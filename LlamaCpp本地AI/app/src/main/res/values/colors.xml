@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS System Colors -->
+    <color name="colorPrimary">#007AFF</color>
+    <color name="colorPrimaryDark">#0051D5</color>
+    <color name="colorAccent">#34C759</color>
+
+    <!-- Backgrounds -->
+    <color name="ios_bg">#F2F2F7</color>
+    <color name="ios_bg_dark">#E5E5EA</color>
+    <color name="ios_surface">#FFFFFF</color>
+    <color name="ios_surface_glass">#F2FFFFFF</color>
+    <color name="ios_surface_glass_strong">#E6FFFFFF</color>
+
+    <!-- Text -->
+    <color name="ios_text_primary">#1C1C1E</color>
+    <color name="ios_text_secondary">#8E8E93</color>
+    <color name="ios_text_tertiary">#C7C7CC</color>
+
+    <!-- iOS Blue -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_blue_light">#5AC8FA</color>
+    <color name="ios_blue_pressed">#0051D5</color>
+
+    <!-- Separator -->
+    <color name="ios_separator">#C6C6C8</color>
+
+    <!-- Glass border -->
+    <color name="glass_border">#40FFFFFF</color>
+    <color name="glass_border_dark">#20FFFFFF</color>
+
+    <!-- 新版 aapt / themes.xml 需要的默认颜色 -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
